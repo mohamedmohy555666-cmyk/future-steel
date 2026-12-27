@@ -5,6 +5,20 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>بيت المستقبل ستيل | حلول معدنية ذكية لتنظيم المنزل</title>
 <meta name="description" content="بيت المستقبل ستيل - منظمات حمامات ومطابخ ومنشر سحري بجودة عالية وضمان معتمد. شحن لمصر ودول الخليج وطلب مباشر عبر واتساب.">
+<link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="بيت المستقبل ستيل | حلول معدنية ذكية لتنظيم المنزل">
+<meta property="og:description" content="منظمات حمامات ومطابخ ومنشر سحري بجودة عالية وضمان معتمد. شحن سريع لمصر ودول الخليج وطلب مباشر عبر واتساب.">
+<meta property="og:url" content="https://mohamedmohy555666-cmyk.github.io/future-steel/">
+<meta property="og:image" content="https://mohamedmohy555666-cmyk.github.io/future-steel/assets/product_11.webp">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Meta Pixel Code: استبدل YOUR_PIXEL_ID برقم البيكسل الخاص بك لتفعيل التتبع
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','YOUR_PIXEL_ID');fbq('track','PageView');
+</script>
+-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
@@ -197,7 +211,15 @@ footer{background:var(--dark);color:#cbd5e1;padding:42px 20px 88px;margin-top:64
       <a href="#faq">الأسئلة الشائعة</a>
     </nav>
     <div style="display:flex;gap:8px;align-items:center">
-      <button class="admin-btn" onclick="openAdmin()">⚙️ تعديل المتجر</button>
+      <select id="currencySel" onchange="changeCurrency(this.value)" style="border:1px solid var(--border);background:#fff;border-radius:10px;padding:8px 10px;font-weight:800;font-size:13px;color:var(--dark);cursor:pointer">
+        <option value="EGP">🇪🇬 ج.م</option>
+        <option value="SAR">🇸🇦 ر.س</option>
+        <option value="AED">🇦🇪 د.إ</option>
+        <option value="KWD">🇰🇼 د.ك</option>
+        <option value="QAR">🇶🇦 ر.ق</option>
+        <option value="BHD">🇧🇭 د.ب</option>
+        <option value="OMR">🇴🇲 ر.ع</option>
+      </select>
       <button class="cart-btn" onclick="openCart()">🛒 السلة <span class="cart-count" id="cartCount">0</span></button>
     </div>
   </div>
@@ -283,7 +305,7 @@ footer{background:var(--dark);color:#cbd5e1;padding:42px 20px 88px;margin-top:64
   <div class="foot-inner">
     <div><b>بيت المستقبل ستيل</b><p style="margin-top:4px;font-size:13px">حلول معدنية ذكية لتنظيم المنزل • شحن لمصر والخليج</p></div>
     <div>للطلب والاستفسار: <b dir="ltr">+20 10 37842320</b></div>
-    <div style="font-size:13px">© 2026 بيت المستقبل ستيل. جميع الحقوق محفوظة.</div>
+    <div style="font-size:13px">© 2026 بيت المستقبل ستيل. جميع الحقوق محفوظة. <a href="#admin" onclick="openAdmin()" style="opacity:.25;font-size:11px;margin-right:8px">إدارة</a></div>
   </div>
 </footer>
 
@@ -377,7 +399,28 @@ let filter = 'all';
 let cart = JSON.parse(localStorage.getItem('bms_cart_v3') || '[]');
 let activeProd = null, selColor = '', selSize = '', selPrice = 0;
 
-const money = n => Number(n).toLocaleString('en-US') + ' ج.م';
+const currencies = {
+  EGP:{rate:1, label:'ج.م', dec:0},
+  SAR:{rate:0.075, label:'ر.س', dec:0},
+  AED:{rate:0.073, label:'د.إ', dec:0},
+  KWD:{rate:0.0061, label:'د.ك', dec:1},
+  QAR:{rate:0.073, label:'ر.ق', dec:0},
+  BHD:{rate:0.0075, label:'د.ب', dec:1},
+  OMR:{rate:0.0077, label:'ر.ع', dec:1}
+};
+let activeCurr = localStorage.getItem('bms_curr') || 'EGP';
+const money = n => {
+  const c = currencies[activeCurr] || currencies.EGP;
+  const val = Number(n) * c.rate;
+  return (c.dec ? val.toFixed(c.dec) : Math.round(val).toLocaleString('en-US')) + ' ' + c.label;
+};
+function changeCurrency(code){
+  activeCurr = code;
+  localStorage.setItem('bms_curr', code);
+  render();
+  if(document.getElementById('cartModal').classList.contains('open')) renderCart();
+}
+if(location.hash === '#admin') setTimeout(()=>openAdmin(), 300);
 const saveCart = () => {
   localStorage.setItem('bms_cart_v3', JSON.stringify(cart));
   document.getElementById('cartCount').textContent = cart.reduce((s,x)=>s+x.qty, 0);
