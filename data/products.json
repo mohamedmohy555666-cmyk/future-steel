@@ -1,30 +1,60 @@
 [
   {
-    "id": "magic-rack",
+    "id": "magic-rack ",
     "name": "المنشر السحري",
     "category": "الإكسسوارات والمنشر",
     "badge": "الأكثر طلباً",
     "featuredRank": 1,
     "price": 999,
     "description": "منشر ملابس ذكي جداري قابل للطي وموفر للمساحة بشكل عبقري. مصنوع من خامات عالية الجودة ومقاوم تماماً للصدأ بطلاء إلكتروستاتيكي مع ضمان 3 سنوات و12 مشبك هدية.",
-    "colors": ["أبيض", "أسود", "بيج", "فضي", "بينك"],
+    "colors": [
+      "أبيض",
+      "أسود",
+      "بيج",
+      "فضي",
+      "بينك"
+    ],
     "sizes": [
-      { "label": "60 سم / 4 أحبال", "price": 999 },
-      { "label": "80 سم / 5 أحبال", "price": 1089 },
-      { "label": "100 سم / 6 أحبال", "price": 1144 },
-      { "label": "120 سم / 6 أحبال", "price": 1199 }
+      {
+        "label": "60 سم / 4 أحبال",
+        "price": 999
+      },
+      {
+        "label": "80 سم / 5 أحبال",
+        "price": 1089
+      },
+      {
+        "label": "100 سم / 6 أحبال",
+        "price": 1144
+      },
+      {
+        "label": "120 سم / 6 أحبال",
+        "price": 1199
+      }
     ],
     "image": "assets/products/dryer-white.webp",
     "colorImages": [
-      { "color": "أبيض", "image": "assets/products/dryer-white.webp" },
-      { "color": "أسود", "image": "assets/products/dryer-black.webp" },
-      { "color": "بيج", "image": "assets/products/dryer-beige.webp" },
-      { "color": "فضي", "image": "assets/products/dryer-silver.webp" },
-      { "color": "بينك", "image": "assets/products/dryer-pink.webp" }
-    ],
-    "giftImage": "",
-    "giftImageAlt": "",
-    "giftImageCaption": ""
+      {
+        "color": "أبيض",
+        "image": "assets/products/dryer-white.webp"
+      },
+      {
+        "color": "أسود",
+        "image": "assets/products/dryer-black.webp"
+      },
+      {
+        "color": "بيج",
+        "image": "assets/products/dryer-beige.webp"
+      },
+      {
+        "color": "فضي",
+        "image": "assets/products/dryer-silver.webp"
+      },
+      {
+        "color": "بينك",
+        "image": "assets/products/dryer-pink.webp"
+      }
+    ]
   },
   {
     "id": "full-bundle-6",
@@ -34,13 +64,8 @@
     "featuredRank": 2,
     "price": 1704,
     "description": "طقم الأرفف الاستانلس (3 قطع) + طقم الشامبو والفرش (3 قطع). حمام مرتب بالكامل في طلب واحد بضمان مدى الحياة.",
-    "colors": [],
-    "sizes": [],
     "image": "assets/products/bundle-6-main.webp",
-    "colorImages": [],
-    "giftImage": "",
-    "giftImageAlt": "",
-    "giftImageCaption": ""
+    "colors": []
   },
   {
     "id": "stainless-shelves-3",
@@ -50,13 +75,8 @@
     "featuredRank": 3,
     "price": 1319,
     "description": "3 أرفف استانلس مرايا فاخرة بفتحة خلاط الحوض وفتحات صرف المياه مع هدية حامل الشاور وضمان مدى الحياة.",
-    "colors": [],
-    "sizes": [],
     "image": "assets/products/stainless-shelves-3-main.webp",
-    "colorImages": [],
-    "giftImage": "",
-    "giftImageAlt": "",
-    "giftImageCaption": ""
+    "colors": []
   },
   {
     "id": "kitchen-two-shelves",
@@ -66,18 +86,31 @@
     "featuredRank": 4,
     "price": 799,
     "description": "رفان لتنظيم المطبخ بمقاس 40 × 11 سم، مقاومان للصدأ والحرارة والرطوبة مع ضمان 3 سنوات.",
-    "colors": ["أبيض", "أسود", "بيج", "فضي"],
-    "sizes": [],
+    "colors": [
+      "أبيض",
+      "أسود",
+      "بيج",
+      "فضي"
+    ],
     "image": "assets/products/kitchen-two-white.webp",
     "colorImages": [
-      { "color": "أبيض", "image": "assets/products/kitchen-two-white.webp" },
-      { "color": "أسود", "image": "assets/products/kitchen-two-black.webp" },
-      { "color": "بيج", "image": "assets/products/kitchen-two-beige.webp" },
-      { "color": "فضي", "image": "assets/products/kitchen-two-silver.webp" }
-    ],
-    "giftImage": "",
-    "giftImageAlt": "",
-    "giftImageCaption": ""
+      {
+        "color": "أبيض",
+        "image": "assets/products/kitchen-two-white.webp"
+      },
+      {
+        "color": "أسود",
+        "image": "assets/products/kitchen-two-black.webp"
+      },
+      {
+        "color": "بيج",
+        "image": "assets/products/kitchen-two-beige.webp"
+      },
+      {
+        "color": "فضي",
+        "image": "assets/products/kitchen-two-silver.webp"
+      }
+    ]
   },
   {
     "id": "double-shelf-60",
@@ -87,18 +120,31 @@
     "featuredRank": 5,
     "price": 1099,
     "description": "رف جداري دورين كاملين بـ 8 هوكات تعليق ومكان مخصص لتعليق الفوط. خامة متينة مقاومة تماماً للصدأ والبخار.",
-    "colors": ["أسود", "أبيض", "بيج", "فضي"],
-    "sizes": [],
+    "colors": [
+      "أسود",
+      "أبيض",
+      "بيج",
+      "فضي"
+    ],
     "image": "assets/products/double-shelf-black.webp",
     "colorImages": [
-      { "color": "أسود", "image": "assets/products/double-shelf-black.webp" },
-      { "color": "أبيض", "image": "assets/products/double-shelf-white.webp" },
-      { "color": "بيج", "image": "assets/products/double-shelf-beige.webp" },
-      { "color": "فضي", "image": "assets/products/double-shelf-silver.webp" }
-    ],
-    "giftImage": "",
-    "giftImageAlt": "",
-    "giftImageCaption": ""
+      {
+        "color": "أسود",
+        "image": "assets/products/double-shelf-black.webp"
+      },
+      {
+        "color": "أبيض",
+        "image": "assets/products/double-shelf-white.webp"
+      },
+      {
+        "color": "بيج",
+        "image": "assets/products/double-shelf-beige.webp"
+      },
+      {
+        "color": "فضي",
+        "image": "assets/products/double-shelf-silver.webp"
+      }
+    ]
   },
   {
     "id": "offer-5-pcs",
@@ -108,18 +154,31 @@
     "featuredRank": 6,
     "price": 1319,
     "description": "أربع أرفف معلقة مع رف مناديل سحري لتنظيم الحمام أو المطبخ بأفضل قيمة.",
-    "colors": ["أبيض", "أسود", "بيج", "فضي"],
-    "sizes": [],
+    "colors": [
+      "أبيض",
+      "أسود",
+      "بيج",
+      "فضي"
+    ],
     "image": "assets/products/five-piece-white.webp",
     "colorImages": [
-      { "color": "أبيض", "image": "assets/products/five-piece-white.webp" },
-      { "color": "أسود", "image": "assets/products/five-piece-black.webp" },
-      { "color": "بيج", "image": "assets/products/five-piece-beige.webp" },
-      { "color": "فضي", "image": "assets/products/five-piece-silver.webp" }
-    ],
-    "giftImage": "",
-    "giftImageAlt": "",
-    "giftImageCaption": ""
+      {
+        "color": "أبيض",
+        "image": "assets/products/five-piece-white.webp"
+      },
+      {
+        "color": "أسود",
+        "image": "assets/products/five-piece-black.webp"
+      },
+      {
+        "color": "بيج",
+        "image": "assets/products/five-piece-beige.webp"
+      },
+      {
+        "color": "فضي",
+        "image": "assets/products/five-piece-silver.webp"
+      }
+    ]
   },
   {
     "id": "sink-bundle-3",
@@ -129,13 +188,8 @@
     "featuredRank": 7,
     "price": 935,
     "description": "رف استانلس حول الخلاط لتنظيم أدوات الحوض، حامل زجاجات وحامل لفرش الأسنان بضمان مدى الحياة.",
-    "colors": [],
-    "sizes": [],
     "image": "assets/products/sink-bundle-3-main.webp",
-    "colorImages": [],
-    "giftImage": "",
-    "giftImageAlt": "",
-    "giftImageCaption": ""
+    "colors": []
   },
   {
     "id": "bath-set-4",
@@ -145,18 +199,31 @@
     "featuredRank": 8,
     "price": 935,
     "description": "طقم حمام 4 قطع معلقة مصممة لتنظيم ذكي واستغلال أمثل للمساحات بمتانة عالية ومقاومة تامة للصدأ والرطوبة مع ضمان 3 سنوات.",
-    "colors": ["أبيض", "أسود", "بيج", "فضي"],
-    "sizes": [],
+    "colors": [
+      "أبيض",
+      "أسود",
+      "بيج",
+      "فضي"
+    ],
     "image": "assets/products/bath-set-4-white.webp",
     "colorImages": [
-      { "color": "أبيض", "image": "assets/products/bath-set-4-white.webp" },
-      { "color": "أسود", "image": "assets/products/bath-set-4-black.webp" },
-      { "color": "بيج", "image": "assets/products/bath-set-4-beige.webp" },
-      { "color": "فضي", "image": "assets/products/bath-set-4-silver.webp" }
-    ],
-    "giftImage": "",
-    "giftImageAlt": "",
-    "giftImageCaption": ""
+      {
+        "color": "أبيض",
+        "image": "assets/products/bath-set-4-white.webp"
+      },
+      {
+        "color": "أسود",
+        "image": "assets/products/bath-set-4-black.webp"
+      },
+      {
+        "color": "بيج",
+        "image": "assets/products/bath-set-4-beige.webp"
+      },
+      {
+        "color": "فضي",
+        "image": "assets/products/bath-set-4-silver.webp"
+      }
+    ]
   },
   {
     "id": "kitchen-set-4",
@@ -166,18 +233,31 @@
     "featuredRank": 9,
     "price": 935,
     "description": "طقم مطبخ 4 قطع معلقة مصممة لتنظيم ذكي واستغلال أمثل للمساحات بمتانة عالية ومقاومة تامة للصدأ والرطوبة مع ضمان 3 سنوات.",
-    "colors": ["أبيض", "أسود", "بيج", "فضي"],
-    "sizes": [],
+    "colors": [
+      "أبيض",
+      "أسود",
+      "بيج",
+      "فضي"
+    ],
     "image": "assets/products/kitchen-set-4-white.webp",
     "colorImages": [
-      { "color": "أبيض", "image": "assets/products/kitchen-set-4-white.webp" },
-      { "color": "أسود", "image": "assets/products/kitchen-set-4-black.webp" },
-      { "color": "بيج", "image": "assets/products/kitchen-set-4-beige.webp" },
-      { "color": "فضي", "image": "assets/products/kitchen-set-4-silver.webp" }
-    ],
-    "giftImage": "",
-    "giftImageAlt": "",
-    "giftImageCaption": ""
+      {
+        "color": "أبيض",
+        "image": "assets/products/kitchen-set-4-white.webp"
+      },
+      {
+        "color": "أسود",
+        "image": "assets/products/kitchen-set-4-black.webp"
+      },
+      {
+        "color": "بيج",
+        "image": "assets/products/kitchen-set-4-beige.webp"
+      },
+      {
+        "color": "فضي",
+        "image": "assets/products/kitchen-set-4-silver.webp"
+      }
+    ]
   },
   {
     "id": "shampoo-brush-3",
@@ -187,13 +267,8 @@
     "featuredRank": 10,
     "price": 659,
     "description": "حوامل شامبو وشاور جل وأماكن لفرش الأسنان بمقاومة تامة للرطوبة وبخار الحمام مع ضمان مدى الحياة.",
-    "colors": [],
-    "sizes": [],
     "image": "assets/products/shampoo-3-main.webp",
-    "colorImages": [],
-    "giftImage": "",
-    "giftImageAlt": "",
-    "giftImageCaption": ""
+    "colors": []
   },
   {
     "id": "tissue-rack-magic",
@@ -203,18 +278,31 @@
     "featuredRank": 11,
     "price": 539,
     "description": "رف المناديل السحري المقاوم للصدأ والرطوبة بمقاس 30 سم، متاح بالأسود والأبيض والبيج والفضي. استفسر عن تفاصيل الضمان قبل الطلب.",
-    "colors": ["أسود", "أبيض", "بيج", "فضي"],
-    "sizes": [],
+    "colors": [
+      "أسود",
+      "أبيض",
+      "بيج",
+      "فضي"
+    ],
     "image": "assets/products/tissue-rack-black.jpeg",
     "colorImages": [
-      { "color": "أسود", "image": "assets/products/tissue-rack-black.jpeg" },
-      { "color": "أبيض", "image": "assets/products/tissue-rack-white.jpeg" },
-      { "color": "بيج", "image": "assets/products/tissue-rack-beige.jpeg" },
-      { "color": "فضي", "image": "assets/products/tissue-rack-silver.jpeg" }
-    ],
-    "giftImage": "",
-    "giftImageAlt": "",
-    "giftImageCaption": ""
+      {
+        "color": "أسود",
+        "image": "assets/products/tissue-rack-black.jpeg"
+      },
+      {
+        "color": "أبيض",
+        "image": "assets/products/tissue-rack-white.jpeg"
+      },
+      {
+        "color": "بيج",
+        "image": "assets/products/tissue-rack-beige.jpeg"
+      },
+      {
+        "color": "فضي",
+        "image": "assets/products/tissue-rack-silver.jpeg"
+      }
+    ]
   },
   {
     "id": "clothespins-box",
@@ -224,14 +312,30 @@
     "featuredRank": 12,
     "price": 539,
     "description": "بوكس عملي لتنظيم المشابك بمقاس 20 × 12 × 15 سم، مع هدية 12 مشبك وضمان 3 سنوات.",
-    "colors": ["أسود", "بيج", "فضي", "أبيض"],
-    "sizes": [],
+    "colors": [
+      "أسود",
+      "بيج",
+      "فضي",
+      "أبيض"
+    ],
     "image": "assets/products/clothespins-black.webp",
     "colorImages": [
-      { "color": "أسود", "image": "assets/products/clothespins-black.webp" },
-      { "color": "بيج", "image": "assets/products/clothespins-beige.webp" },
-      { "color": "فضي", "image": "assets/products/clothespins-silver.webp" },
-      { "color": "أبيض", "image": "assets/products/clothespins-white.webp" }
+      {
+        "color": "أسود",
+        "image": "assets/products/clothespins-black.webp"
+      },
+      {
+        "color": "بيج",
+        "image": "assets/products/clothespins-beige.webp"
+      },
+      {
+        "color": "فضي",
+        "image": "assets/products/clothespins-silver.webp"
+      },
+      {
+        "color": "أبيض",
+        "image": "assets/products/clothespins-white.webp"
+      }
     ],
     "giftImage": "assets/products/clothespins-gift.jpeg",
     "giftImageAlt": "12 مشبك ملون هدية مع بوكس المشابك",
