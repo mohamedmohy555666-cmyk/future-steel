@@ -1,0 +1,99 @@
+media:
+  input: assets/products
+  output: assets/products
+
+content:
+  - name: products
+    label: المنتجات
+    type: file
+    path: data/products.json
+    list: true
+    operations:
+      delete: false
+    fields:
+      - name: id
+        type: string
+        required: true
+        description: "معرّف فريد بالإنجليزية. لا تغيّر معرّفات المنتجات الحالية."
+      - name: name
+        type: string
+        required: true
+        label: اسم المنتج
+      - name: category
+        type: select
+        label: القسم
+        options:
+          values:
+            - الأرفف
+            - الأطقم والباقات
+            - الإكسسوارات والمنشر
+      - name: badge
+        type: string
+        label: الشارة
+      - name: featuredRank
+        type: number
+        label: ترتيب العرض
+      - name: price
+        type: number
+        required: true
+        label: السعر بالجنيه المصري
+      - name: description
+        type: text
+        label: الوصف
+      - name: colors
+        type: select
+        label: الألوان المتاحة
+        options:
+          multiple: true
+          values:
+            - أبيض
+            - أسود
+            - بيج
+            - فضي
+            - بينك
+      - name: sizes
+        type: object
+        list: true
+        label: المقاسات وأسعارها
+        fields:
+          - name: label
+            type: string
+            required: true
+            label: المقاس
+          - name: price
+            type: number
+            required: true
+            label: سعر المقاس
+      - name: image
+        type: image
+        required: true
+        label: الصورة الأساسية
+      - name: colorImages
+        type: object
+        list: true
+        label: صور الألوان
+        fields:
+          - name: color
+            type: select
+            required: true
+            label: اللون
+            options:
+              values:
+                - أبيض
+                - أسود
+                - بيج
+                - فضي
+                - بينك
+          - name: image
+            type: image
+            required: true
+            label: صورة اللون
+      - name: giftImage
+        type: image
+        label: صورة الهدية الإضافية
+      - name: giftImageAlt
+        type: string
+        label: وصف صورة الهدية
+      - name: giftImageCaption
+        type: string
+        label: عنوان صورة الهدية
